@@ -149,12 +149,14 @@
     if (!content) return;
     var d = el('div', 'ct-field'); add(d, el('h4', null, label), content); add(parent, d);
   }
-  function renderEntry(e) {
+  function renderEntry(e, isOpen) {
     var li = el('li', 'ct-entry'); if (e.id) li.id = e.id;
+    var det = el('details', 'ct-entry-details'); if (isOpen) det.open = true;
+    var sum = el('summary', 'ct-entry-summary');
     var meta = el('div', 'ct-entry-meta');
     add(meta, el('span', 'log-tag', e.date || ''), e.phase && el('span', 'pill', e.phase));
+    add(sum, meta, add(el('div', 'ct-entry-head'), el('h3', null, e.title), el('span', 'ct-entry-toggle', '')));
     var body = el('div', 'ct-entry-body');
-    add(body, el('h3', null, e.title));
     field(body, 'Objective', e.objective && el('p', null, e.objective));
     field(body, 'Approach', e.approach && el('p', null, e.approach));
     field(body, 'Work completed', e.completed && e.completed.length ? list(e.completed, 'ct-bullets') : null);
@@ -162,7 +164,7 @@
     field(body, 'Technical decisions', e.decisions && e.decisions.length ? list(e.decisions, 'ct-bullets') : null);
     (e.blocks || []).forEach(function (b) { var f = BLOCKS[b.type]; if (f) add(body, f(b)); });
     field(body, 'Next steps', e.next && e.next.length ? list(e.next, 'ct-bullets') : null);
-    return add(li, meta, body);
+    return add(li, add(det, sum, body));
   }
   function renderJournal(host) {
     var s = section(host, 'Work journal', 'log');
@@ -171,7 +173,7 @@
       return;
     }
     var ol = el('ol', 'ct-journal');
-    D.journal.forEach(function (e) { add(ol, renderEntry(e)); });
+    D.journal.forEach(function (e, i) { add(ol, renderEntry(e, i === 0)); });
     add(s, ol);
   }
 

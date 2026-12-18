@@ -171,6 +171,7 @@ section{padding:80px 0;position:relative}
 
 /* Open-in-place details */
 .content-details{margin:24px 0;border:1px solid var(--dui-grey-200);border-radius:var(--dui-radius-panel);background:var(--dui-white);padding:0 20px}
+.about-cols .content-details{background:var(--dui-grey-100);border-radius:var(--dui-radius-card)}
 .content-details>summary{cursor:pointer;padding:16px 0;font-size:.9375rem;font-weight:600;min-height:48px;list-style:none;display:flex;align-items:center;justify-content:space-between}
 .content-details>summary::-webkit-details-marker{display:none}
 .content-details>summary::after{content:"+";font-size:1.25rem;font-weight:400;line-height:1}
@@ -186,7 +187,7 @@ section{padding:80px 0;position:relative}
 .ship-list{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .ship-card{
   --ring:var(--dui-ring-4);position:relative;display:flex;flex-direction:column;gap:16px;min-width:0;padding:24px;
-  background:var(--dui-white);border:1px solid var(--dui-grey-200);border-radius:var(--dui-radius-card);
+  background:var(--dui-grey-100);border:1px solid var(--dui-grey-200);border-radius:var(--dui-radius-card);
   transition:border-color var(--dui-dur) var(--dui-ease);
 }
 .ship-card:nth-child(2){--ring:var(--dui-ring-3)}
@@ -198,7 +199,7 @@ section{padding:80px 0;position:relative}
 .ship-who{min-width:0;line-height:1.3}
 .ship-who strong{display:block;font-weight:700;font-size:.9375rem}
 .ship-who span{display:block;font-size:.875rem;color:var(--dui-grey-600)}
-.ship-ver{flex:none;font:500 12px/1.5 var(--dui-font);padding:3px 12px;border-radius:var(--dui-radius-pill);background:var(--dui-grey-100);color:var(--dui-grey-800);white-space:nowrap}
+.ship-ver{flex:none;font:500 12px/1.5 var(--dui-font);padding:3px 12px;border-radius:var(--dui-radius-pill);background:var(--dui-white);color:var(--dui-grey-800);white-space:nowrap}
 .ship-card h3{font-size:1.5rem;margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .ship-card h3 a::after{content:"";position:absolute;inset:0;border-radius:var(--dui-radius-card)}
 .ship-card h3 a:focus-visible{outline:none}
@@ -410,7 +411,7 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 .trace-table{min-width:56rem}
 .trace-table th[scope=row]{font-weight:700;white-space:nowrap}
 .trace-table .pending{color:var(--dui-grey-600);font-size:.9375rem}
-.live-card{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px;margin-bottom:24px;border:1px solid var(--dui-grey-200);border-radius:var(--dui-radius-card);background:var(--dui-white);color:inherit;text-decoration:none;transition:border-color var(--dui-dur) var(--dui-ease)}
+.live-card{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px;margin-bottom:24px;border:1px solid var(--dui-grey-200);border-radius:var(--dui-radius-card);background:var(--dui-grey-100);color:inherit;text-decoration:none;transition:border-color var(--dui-dur) var(--dui-ease)}
 .live-card:hover{border-color:var(--dui-black)}
 .live-card:focus-visible{outline:2px solid var(--dui-black);outline-offset:3px}
 .live-card h3{font-size:1.5rem;margin:12px 0 8px}

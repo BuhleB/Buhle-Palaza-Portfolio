@@ -3,16 +3,12 @@
 window.CT_DATA = {
   phases: [
     { name: 'Requirements analysis', status: 'complete', artefacts: [
-      { title: 'Software Requirements Specification', type: 'PDF', href: 'evidence/candidate-tracker/cohort-manager-srs.pdf' },
-      { title: 'Clarification requests and decision log', type: 'PDF, 6 pages', href: 'evidence/candidate-tracker/cohort-manager-clarification-log.pdf' }
+      { title: 'Software Requirements Specification', type: 'PDF', href: 'evidence/candidate-tracker/cohort-manager-srs.pdf' }
     ] },
     { name: 'Test planning', status: 'complete', artefacts: [
       { title: 'Software Test Plan', type: 'PDF, 12 pages', href: 'evidence/candidate-tracker/cohort-manager-test-plan.pdf' }
     ] },
-    { name: 'Test analysis and design', status: 'in-progress', artefacts: [
-      { title: 'Requirements traceability matrix', type: 'Excel, 57 of 142 requirements analysed', href: 'evidence/candidate-tracker/cohort-manager-traceability-matrix.xlsx' },
-      { title: 'Evidence submission state models', type: 'PDF, 6 pages', href: 'evidence/candidate-tracker/cohort-manager-evidence-submission-state-models.pdf' }
-    ] },
+    { name: 'Test analysis and design', status: 'in-progress' },
     { name: 'Test implementation', status: 'upcoming' },
     { name: 'Manual testing', status: 'upcoming' },
     { name: 'Test automation', status: 'upcoming' },
@@ -84,11 +80,6 @@ window.CT_DATA = {
           { label: 'Test conditions', value: 192 },
           { label: 'Clarification requests', value: 30 },
           { label: 'Top-priority conditions', value: 91 }
-        ] },
-        { type: 'links', title: 'Documents from this work', items: [
-          { title: 'Clarification requests and decision log (PDF)', href: 'evidence/candidate-tracker/cohort-manager-clarification-log.pdf' },
-          { title: 'Requirements traceability matrix (Excel, 57 of 142 requirements analysed)', href: 'evidence/candidate-tracker/cohort-manager-traceability-matrix.xlsx' },
-          { title: 'Evidence submission state models (PDF)', href: 'evidence/candidate-tracker/cohort-manager-evidence-submission-state-models.pdf' }
         ] }
       ],
       next: [
